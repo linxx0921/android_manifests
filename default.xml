@@ -16,4 +16,11 @@
   <project path="kernel/oneplus/sm8750-devicetrees" name="android_kernel_oneplus_sm8750-devicetrees" remote="los" revision="lineage-24.0" />
 
   <project path="hardware/oplus" name="android_hardware_oplus" remote="los" revision="lineage-24.0" />
+
+  <!-- Pista upstream tracking forks: VoltageOS 17 + the new LineageOS accessories HAL/sepolicy. -->
+  <remove-project name="hardware_voltage_interfaces" />
+  <project path="hardware/voltage/interfaces" name="hardware_voltage_interfaces" remote="linxx0921" revision="vos-6" />
+
+  <remove-project name="device_voltage_sepolicy" />
+  <project path="device/voltage/sepolicy" name="device_voltage_sepolicy" remote="linxx0921" revision="vos-6" />
 </manifest>
