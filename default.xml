@@ -20,11 +20,4 @@
   <!-- sm8750 sepolicy_vndr: use LineageOS upstream instead of the VoltageOS copy. -->
   <remove-project name="device_qcom_sepolicy_vndr_sm8750" />
   <project path="device/qcom/sepolicy_vndr/sm8750" name="android_device_qcom_sepolicy_vndr" remote="los" revision="lineage-24.0-caf-sm8750" />
-
-  <!-- Pista upstream tracking forks: VoltageOS 17 + the new LineageOS accessories HAL/sepolicy. -->
-  <remove-project name="hardware_voltage_interfaces" />
-  <project path="hardware/voltage/interfaces" name="hardware_voltage_interfaces" remote="linxx0921" revision="vos-6" />
-
-  <remove-project name="device_voltage_sepolicy" />
-  <project path="device/voltage/sepolicy" name="device_voltage_sepolicy" remote="linxx0921" revision="vos-6" />
 </manifest>
